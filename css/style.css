@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffe6f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ff8fc7;
+    width: 350px;
+}
+
+h1 {
+    color: #ff4fa3;
+    margin-bottom: 10px;
+}
+
+#hint {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+#hangmanCanvas {
+    margin: 15px 0;
+}
+
+#word {
+    font-size: 28px;
+    letter-spacing: 8px;
+    margin-bottom: 15px;
+}
+
+#wrong-letters {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#keyboard button {
+    margin: 3px;
+    padding: 8px 12px;
+    background: #ff80bf;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#keyboard button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#reset {
+    background: #ff4fa3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#reset:hover {
+    background: #e60073;
+}
+
